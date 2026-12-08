@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "496747027859",
+    "project_id": "db-syahirah",
+    "storage_bucket": "db-syahirah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496747027859:android:adeea20890c48f965f5c66",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSLQkACIV1pYZ5neo5JWiSi7izgw1QtHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496747027859:android:6a5972def12bda8b5f5c66",
+        "android_client_info": {
+          "package_name": "com.company.apptuto6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSLQkACIV1pYZ5neo5JWiSi7izgw1QtHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496747027859:android:57560fd690f874175f5c66",
+        "android_client_info": {
+          "package_name": "com.example.apptuto6v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSLQkACIV1pYZ5neo5JWiSi7izgw1QtHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
